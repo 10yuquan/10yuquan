@@ -7,19 +7,19 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top">
       <h2>我</h2>
       yuquan 在前<br>
       Shi 在后<br>
       两截，一个人
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top">
       <h2>是</h2>
       me is me<br>
       不翻译<br>
       一译就变味
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top">
       <h2>我</h2>
       第二个我<br>
       不是回声<br>
